@@ -11,7 +11,9 @@ Photo Restoration is an application of Computational Photography.
 It’s a digital image processing technique that helps to enhance images like removing noise, stabilising it and removing strokes and marks and blah-blah-blah! 
 It’s only because of many image processing techniques that you are able get quite good photos even with your smartphones. Computational photography is quite handy! Isn’t it?
 
-[[https://cdn-images-1.medium.com/max/1000/0*FfMH2LGrQE-aWBmQ.]]
+[[https://cdn-images-1.medium.com/max/1400/0*FfMH2LGrQE-aWBmQ.]]
+
+
 [[https://cdn-images-1.medium.com/max/1000/1*_7s_So5jFb7UwtJ4Ylqa9w.png]]
 
 
