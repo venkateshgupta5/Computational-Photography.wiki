@@ -1,0 +1,34 @@
+Welcome to the Computational-Photography wiki!
+
+* Photo Restoration Using Open CV
+
+Umm, you must be having photos of your childhood. And yeah, those photos of yours are quite unlike that you have these days. Just as you have got them archived in your albums and cherish revisiting them, you must have observed that a few photos of yours might have got folded with a few marks and strokes here and there. 
+
+Well, let’s fix them today!
+Photo Restoration is an application of Computational Photography.
+
+** WTF is Computational Photography?
+It’s a digital image processing technique that helps to enhance images like removing noise, stabilising it and removing strokes and marks and blah-blah-blah! 
+It’s only because of many image processing techniques that you are able get quite good photos even with your smartphones. Computational photography is quite handy! Isn’t it?
+
+
+
+
+
+** Let’s see what cv2.inpaint function parameters are :-
+cv2.inpaint(input image, mask, inpaintRadius, Inpaint Method)
+
+inpaintRadius – Radius of a circular neighbourhood of each point in painted that is considered by the algorithm.
+
+#+BEGIN_QUOTE
+Smaller values look less blurred, while larger values look more pixelated or blurred.
+
+#+END_QUOTE
+
+*Inpaint Methods -*
+*INPAINT_NS* - Navier-Stokes based method [Navier01] -
+
+*INPAINT_TELEA* - Method by Alexandru Telea [Telea04] -
+Better as it integrates more seamlessly into the image.
+
+
